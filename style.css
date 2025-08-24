@@ -1,0 +1,78 @@
+body{
+    background-image: url(https://thumbs.dreamstime.com/b/calculator-background-made-vector-illustration-39034340.jpg);
+    opacity: 200%;
+}
+.cal{height: 70vh;
+    max-width: 25vw;
+    background-color: rgb(59, 57, 57);
+    justify-content: center;
+    margin-left: 305px;
+    justify-items: center;
+    margin-top: 100px;
+    border-radius: 2%;
+    text-align: center;
+
+}
+.display{width: 23.2vw;
+    height: 14.7vh;
+    background-color:rgb(184, 185, 179) ;
+    border-radius: 5%;
+    text-align: left;
+    
+    color: black;
+    font-size: 37px;
+    
+}
+.spa{
+    height: 2vh;
+}
+.top{width: 23.5vw;
+    height: 15vh;
+    background-color: rgb(187, 167, 167);
+    margin-top: 0001px;
+    border-radius: 6%;
+ 
+
+    
+
+}
+.button.display{
+    background-color: rgb(0, 0, 0);
+
+    height: 459px;
+}
+
+.bottom{
+    color: rgb(60, 58, 61);
+    background-color: rgb(102, 107, 107);
+    height: 51vh;
+    width: 24vw;
+    margin-top: 12px;
+    border-radius: 3%;
+    
+}
+.button{
+    font-size: larger;
+    background-color: azure;
+    height: 8vh;
+    width: 3vw;
+    border-radius: 30%;
+    margin: 10px 25px;
+    
+    
+    
+}
+.button:hover{ 
+    caret-color: rgb(163, 162, 71);
+    color: rgb(148, 6, 243);
+    background-color: rgb(209, 212, 21);
+    font-size: 1.1rem;
+    
+    
+}
+.answ{
+    text-align: right;
+    font-size: 35px;
+    padding-top: 69px;
+    
+}

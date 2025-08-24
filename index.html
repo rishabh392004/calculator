@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+
+    <title>Document</title>
+    <div class="cal">
+        
+        <div class="spa"></div>
+        <div class="top">
+<input type="text" class="display" id="display" disabled>
+        </div>
+        <div class="bottom">
+<button class="button"id="btn_Ac" onclick="clearDisplay()">AC</button>
+<button class="button" id="btn_()" onclick="deleteLast()">DEL</button>   
+<button class="button" id="btn_%" onclick="appendoperation('%')">%</button>
+<button class="button" id="btn_/" onclick="appendoperation('/')">/</button>
+<button class="button" id="btn_7">7</button>
+    <button class="button" id="btn_8" onclick="appendnumber('8')">8</button>
+    <button class="button" id="brn_9" onclick="appendnumber('9')">9</button>
+    <button class="button " id="btn_*" onclick="appendoperation('*')">*</button>
+    <button class="button" id="btn_4" onclick="appendnumber('4')">4</button>
+    <button class="button" id="btn_5" onclick="appendnumber('5')">5</button>
+    <button class="button" id="btn_6" onclick="appendnumber('6')">6</button>
+    <button class="button" id="btn_+" onclick="appendoperation('+')">+</button>
+    <button class="button" id="btn_1" onclick="appendnumber('1')">1</button>
+    <button class="button" id="btn_2" onclick="appendnumber('2')">2</button>
+    <button class="button" id="btn_3" onclick="appendnumber('3')">3</button>
+    <button class="button" id="btn_-" onclick="appendoperation('-')">-</button>
+    <button class="button" id="btn_0" onclick="appendnumber('0')">0</button>
+    <button class="button" id="btn_." onclick="appendDecimal()">.</button>
+    <button class="button" id="btn_5" onclick="appendoperation('%')">%</button>
+    <button class="button" id="btn_=" onclick="calculate()">=</button>
+          <script src="cal.js"></script>  
+            
+
+        </div>
+    </div>
+    
+</head>
+<body>
+    
+</body>
+</html>
